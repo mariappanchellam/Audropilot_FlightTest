@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Safe flight-control learning on minimal hardware: replay videos</title>
+<style>body{font-family:system-ui,sans-serif;max-width:960px;margin:2rem auto;padding:0 1rem;color:#222;line-height:1.5}video{width:100%;border:1px solid #ddd;border-radius:6px}h2{margin-top:2rem}</style></head>
+<body>
+<h1>Safe flight-control learning on minimal hardware</h1>
+<p>Mariappan Chellam. One CUAV X7 board running ArduCopter 4.7.2 on the bench, no propellers. Each video replays the board's attitude from its onboard 400 Hz log. Code, data and plan: <a href="https://github.com/mariappanchellam/Audropilot_FlightTest">github.com/mariappanchellam/Audropilot_FlightTest</a></p>
+<h2 id="flight1">Flight 1: hand-moved sortie (27 s)</h2>
+<p>About 12 s of hand motion: roll up to 104°, pitch up to 53°, peak roll rate about 914°/s.</p>
+<video controls preload="metadata" playsinline src="videos/Flight1_hand_moved_sortie.mp4"></video>
+<h2 id="flight2">Flight 2: static baseline (39 s)</h2>
+<p>The same board held still after a reboot, used as a reference for sensor noise and drift.</p>
+<video controls preload="metadata" playsinline src="videos/Flight2_static_baseline.mp4"></video>
+</body></html>

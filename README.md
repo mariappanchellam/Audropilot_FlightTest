@@ -6,6 +6,8 @@ It starts with the least hardware that still gives real data: one flight control
 
 ![Flight 1 preview](docs/flight1_preview.gif)
 
+**Watch the videos in your browser:** https://mariappanchellam.github.io/Audropilot_FlightTest/
+
 ## Setup
 
 - **Flight controller:** CUAV X7 running ArduCopter 4.7.2, hexacopter X frame
